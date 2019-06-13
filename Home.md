@@ -1,8 +1,8 @@
-Welcome to the modrobot wiki!
+# modrobot wiki
 
 Install: unzip folder anywhere, run modrobot.exe
 
-Instances:
+## Instances:
 
 Click "ADD", select your MultiMC folder, or an instance folder, or an instance mods folder.
 
@@ -10,7 +10,7 @@ Set MINVER and MAXVER for the MC versions of the instance. For example: 1.14 and
 
 Click "OPEN" to open the instance MODS window. The last selected instance is saved, next time you can use the "Instance" icon on the main menu.
 
-Mods:
+## Mods:
 
 Opens the mods window for the last selected instance.
 
@@ -22,23 +22,23 @@ Mod dependencies:
 
 Open the mod dependencies window for the last selected instance.
 
-Projects:
+## Projects:
 
 Open the project window. Click "GET NEW" to download new projects data. (This is not required to update mods. This form is just for data junkies)
 
-Files:
+## Files:
 
 Same as "Projects"
 
-Game versions:
+## Game versions:
 
 All the MC versions as reported by the mod files.
 
-Dependencies:
+## Dependencies:
 
 All the file dependencies extracted from downloaded data.
 
-Stats:
+## Stats:
 
 Shows record totals for the tables. The ZAP" button erases the instances and mods tables.
 
