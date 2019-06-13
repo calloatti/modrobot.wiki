@@ -8,7 +8,7 @@ Click "ADD", select your MultiMC folder, or an instance folder, or an instance m
 
 Set MINVER and MAXVER for the MC versions of the instance. For example: 1.14 and 1.14.2
 
-Click "OPEN" to open the instance MODS window. The last selected instance is saved, next time you can use the "Instance" icon on the main menu.
+Click "OPEN" to open the instance MODS window. The last selected instance is saved, next time you can use the "Mods" icon on the main menu.
 
 ## Mods:
 
