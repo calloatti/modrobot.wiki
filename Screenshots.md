@@ -12,3 +12,9 @@
 ***
 [FILES](https://user-images.githubusercontent.com/12817862/59504821-37830b00-8e7a-11e9-9fff-286b622a00fd.png)
 ![FILES](https://user-images.githubusercontent.com/12817862/59504821-37830b00-8e7a-11e9-9fff-286b622a00fd.png)
+***
+[DEPENDENCIES](https://user-images.githubusercontent.com/12817862/59504967-8f217680-8e7a-11e9-930f-8d0d1f946318.png)
+![DEPENDENCIES](https://user-images.githubusercontent.com/12817862/59504967-8f217680-8e7a-11e9-930f-8d0d1f946318.png)
+***
+![FILE VERSIONS](https://user-images.githubusercontent.com/12817862/59505119-e1fb2e00-8e7a-11e9-9310-0e20db89ac47.png)
+![FILE VERSIONS](https://user-images.githubusercontent.com/12817862/59505119-e1fb2e00-8e7a-11e9-9310-0e20db89ac47.png)
