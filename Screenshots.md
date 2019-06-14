@@ -7,3 +7,8 @@
 [MOD DEPENDENCIES](https://user-images.githubusercontent.com/12817862/59504266-fb02df80-8e78-11e9-9faa-5da1b6019517.png)
 ![MOD DEPENDENCIES](https://user-images.githubusercontent.com/12817862/59504266-fb02df80-8e78-11e9-9faa-5da1b6019517.png)
 ***
+[PROJECTS](https://user-images.githubusercontent.com/12817862/59504738-f8ed5080-8e79-11e9-8190-f2d1ca4a21c9.png)
+![PROJECTS](https://user-images.githubusercontent.com/12817862/59504738-f8ed5080-8e79-11e9-8190-f2d1ca4a21c9.png)
+***
+[FILES](https://user-images.githubusercontent.com/12817862/59504821-37830b00-8e7a-11e9-9fff-286b622a00fd.png)
+![FILES](https://user-images.githubusercontent.com/12817862/59504821-37830b00-8e7a-11e9-9fff-286b622a00fd.png)
