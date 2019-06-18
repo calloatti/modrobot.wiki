@@ -36,7 +36,9 @@ Downloads Curse data for the currently selected mod.
 
 Opens versions list, where you can pick the file to download when updating the mod. This enables you to upgrade/downgrade a mod version.
 
-`UPDATE ALL` Updates all the mod jars
+`UPDATE ALL` 
+
+Updates all the mod jars
 
 `UPDATE` 
 
