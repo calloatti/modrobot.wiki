@@ -12,25 +12,43 @@ Click "OPEN" to open the instance MODS window. The last selected instance is sav
 
 Opens the mods window for the last selected instance.
 
-Set `MINVER` and `MAXVER` for the MC versions of the instance. For example: 1.14 and 1.14.2
+`MINVER` and `MAXVER` 
 
-`SCAN` Scans the instance mods folder. Click "GET" to download all the mod data available.
+Sets Min and Max Minecraft versions if the instance. For example: 1.14 and 1.14.2. This is used when searching for mod updates.
 
-`DEPS` Opens the dependencies window for the instance.
+`SCAN` 
 
-`REFRESH ALL` Downloads Curse data for all the mods
+Scans the instance mods folder. Click "GET" to download all the mod data available.
 
-`REFRESH` Downloads Curse data for the currently selected mod.
+`DEPS` 
 
-`VERSIONS` Opens versions list, where you can pick the file to download when updating the mod. This enables you to upgrade/downgrade a mod version.
+Opens the dependencies window for the instance.
+
+`REFRESH ALL` 
+
+Downloads Curse data for all the mods
+
+`REFRESH` 
+
+Downloads Curse data for the currently selected mod.
+
+`VERSIONS` 
+
+Opens versions list, where you can pick the file to download when updating the mod. This enables you to upgrade/downgrade a mod version.
 
 `UPDATE ALL` Updates all the mod jars
 
-`UPDATE` Updates the currently selected mod jar
+`UPDATE` 
 
-'E\D` Enables/disables the mod by appending ".disabled" to the file name, like MultiMC
+Updates the currently selected mod jar
 
-`INSTANCES` Opens Intances menu to select another instance.
+`E\D` 
+
+Enables/disables the mod by appending ".disabled" to the file name, like MultiMC
+
+`INSTANCES` 
+
+Opens Intances menu to select another instance.
 
 ## Mod dependencies:
 
