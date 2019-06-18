@@ -2,11 +2,13 @@
 
 Install: unzip folder anywhere, run modrobot.exe
 
+Open `INSTANCES`
+
 ## Instances:
 
-Click "ADD", select your MultiMC folder, or an instance folder, or an instance mods folder.
+Click `ADD` top left on the toolbar, select your MultiMC folder, or an instance folder, or an instance mods folder.
 
-Click "OPEN" to open the instance MODS window. The last selected instance is saved, next time you can use the "Mods" icon on the main menu.
+Click `OPEN` to open the instance MODS window. The last selected instance is saved, next time you can use the `MODS` icon on the main menu.
 
 ## Mods:
 
