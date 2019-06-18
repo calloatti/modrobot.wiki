@@ -54,6 +54,8 @@ Enables/disables the mod by appending ".disabled" to the file name, like MultiMC
 
 Opens Intances menu to select another instance.
 
+Double-Click on a mod to toggle "INCLUDE IN UPDATE ALL" (last column, UPD)
+
 ## Mod dependencies:
 
 Open the mod dependencies window for the last selected instance.
