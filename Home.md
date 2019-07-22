@@ -1,6 +1,10 @@
 # modrobot wiki
 
-Install: unzip folder anywhere, run modrobot.exe
+Go here: https://github.com/calloatti/modrobot/releases
+
+Click on the title of the latest release, download modrobot.zip
+
+Install: unzip the contents of the zipfile anywhere (the zip file itself contains a modrobot folder with all the files inside that folder), run modrobot.exe
 
 Open `INSTANCES`
 
