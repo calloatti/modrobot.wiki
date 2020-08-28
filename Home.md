@@ -6,59 +6,58 @@ Click on the title of the latest release, download modrobot.zip
 
 Install: unzip the contents of the zipfile anywhere (the zip file itself contains a modrobot folder with all the files inside that folder), run modrobot.exe
 
-Open `INSTANCES`
+Open `INSTANCES (START HERE)`
 
 ## Instances:
 
 Click `ADD` top left on the toolbar, select your MultiMC folder, or an instance folder, or an instance mods folder.
 
-Click `OPEN` to open the instance MODS window. The last selected instance is saved, next time you can use the `MODS` icon on the main menu.
+Now click on `MINVER` and select the minimum Minecraft version for the instance.
+
+Now click on `MAXVER` and select the maximum Minecraft version for the instance.
+
+minver and maxver are used when searching for mod updated on CurseForge. Some mods may be for older/newer MC versions but still work on your instance MC version.
+
+Click `MODS` or doubleclick on the instance row on the grid to open the instance MODS window.
 
 ## Mods:
 
 Opens the mods window for the last selected instance.
 
-`MINVER` and `MAXVER` 
+`SCAN` scans the instance mods folder to find the mods. 
 
-Sets Min and Max Minecraft versions if the instance. For example: 1.14 and 1.14.2. This is used when searching for mod updates.
+`CURSE` downloads CF API data available.
 
-`SCAN` 
+`MODS` updates the mods that have updates available (yellow highlight)
 
-Scans the instance mods folder. Click "GET" to download all the mod data available.
+`ENABLED` toggles a mod enabled/disabled (appends ".disabled" to the mod file name)
 
-`DEPS` 
+`UPDATE` toggles updating a mod when clicking on `MODS`
 
-Opens the dependencies window for the instance.
+`DEL` deletes a mod (a backup copy is kept in "mods.backups")
 
-`REFRESH ALL` 
+`RUN` runs the MultiMC instance
 
-Downloads Curse data for all the mods
+`START` starts the dedicated server (if configured and set up) 
 
-`REFRESH` 
+`DEPS` opens the dependencies window for the instance.
 
-Downloads Curse data for the currently selected mod.
 
-`VERSIONS` 
+`VERSIONS`
 
 Opens versions list, where you can pick the file to download when updating the mod. This enables you to upgrade/downgrade a mod version.
 
-`UPDATE ALL` 
+`UPDATE ALL`
 
 Updates all the mod jars
 
-`UPDATE` 
+`UPDATE`
 
-Updates the currently selected mod jar
 
-`E\D` 
-
-Enables/disables the mod by appending ".disabled" to the file name, like MultiMC
-
-`INSTANCES` 
+`INSTANCES`
 
 Opens Intances menu to select another instance.
 
-Double-Click on a mod to toggle "INCLUDE IN UPDATE ALL" (last column, UPD)
 
 ## Mod dependencies:
 
@@ -86,46 +85,67 @@ Shows record totals for the tables. The ZAP" button erases the instances and mod
 
 ## Images:
 
-Click on INSTANCES
+Click on INSTANCES  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62577949-5ef0c580-b876-11e9-93b1-80126fc981c2.png)
 
-Click on ADD
+Click on ADD  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578003-79c33a00-b876-11e9-98e0-c3fdd62d3004.png)
 
 Select instance folder
 
 ![image](https://user-images.githubusercontent.com/12817862/62578060-99f2f900-b876-11e9-8a85-d7da6f232d5d.png)
 
-Set MINVER. This is the min Minecraft version to be used when searching for mod updates
+Set MINVER. This is the min Minecraft version to be used when searching for mod updates  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578270-171e6e00-b877-11e9-872b-6cb6a6a3af3b.png)
 
-Set MAXVER. This is the maxMinecraft version to be used when searching for mod updates
+Set MAXVER. This is the maxMinecraft version to be used when searching for mod updates  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578282-1d144f00-b877-11e9-83a8-17892a5e0530.png)
 
-Click on SERVER FOLDER to select a target server folder if you want to export this client instance as a server install.
+Click on SERVER FOLDER to select a target server folder if you want to export this client instance as a server install.  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578343-47660c80-b877-11e9-8941-0b2b71392d8d.png)
 
-Select target server folder
+Select target server folder  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578381-619fea80-b877-11e9-8be0-75e0055f5b9a.png)
 
-Click on OPEN to open the INSTANCES form.
+Click on OPEN to open the INSTANCES form.  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578485-a461c280-b877-11e9-89f6-915e3d5636ff.png)
 
-Click on SCAN to scan the instance mod folder for mods
+Click on SCAN to scan the instance mod folder for mods  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578551-cd825300-b877-11e9-9eb3-140c4d9a9c9e.png)
 
-Click on CURSE to download project and files data of the instance mod files
+Click on CURSE to download project and files data of the instance mod files  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62578633-fc002e00-b877-11e9-9d46-0252866bab9e.png)
 
-A yellow highlighted row indicates that there is a newer file available. 
-A red highlighted row indicates that the file could not be found on CurseForge
+A yellow highlighted row indicates that there is a newer file available.  
+A red highlighted row indicates that the file could not be found on CurseForge  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62579125-56e65500-b879-11e9-9cc2-7094af1ba89e.png)
 
-Click on DOWNLOAD to download the available updates
+Click on DOWNLOAD to download the available updates  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62579166-6e254280-b879-11e9-9ac9-8ba82a82ba01.png)
 
-Click on SERVER to create a server instance in the selected folder
+Click on SERVER to create a server instance in the selected folder  
+ 
+
 ![image](https://user-images.githubusercontent.com/12817862/62579312-cc522580-b879-11e9-9fc0-647b31b1e248.png)
-
-
-
