@@ -16,6 +16,8 @@ Now click on `MINVER` and select the minimum Minecraft version for the instance.
 
 Now click on `MAXVER` and select the maximum Minecraft version for the instance.
 
+You may need to fetch the newer MC versions using "MINECRAFT VERSIONS" on the main menu.
+
 minver and maxver are used when searching for mod updated on CurseForge. Some mods may be for older/newer MC versions but still work on your instance MC version.
 
 Click `MODS` or doubleclick on the instance row on the grid to open the instance MODS window.
